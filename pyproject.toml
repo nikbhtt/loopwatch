@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopwatch"
+version = "0.1.0"
+description = "Find loops, ping-pong tool calls, steps after the final answer and blown budgets in LLM agent traces"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+loopwatch = "loopwatch.cli:main"
+
+[tool.setuptools]
+packages = ["loopwatch"]
