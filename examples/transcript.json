@@ -1,0 +1,10 @@
+{"run_id": "chat-weather", "messages": [
+  {"role": "user", "content": "Is it raining in Pune?"},
+  {"role": "assistant", "tool_calls": [{"id": "c1", "function": {"name": "get_weather", "arguments": "{\"city\": \"Pune\"}"}}], "usage": {"prompt_tokens": 400, "completion_tokens": 30}},
+  {"role": "tool", "tool_call_id": "c1", "content": "Error: weather service unavailable"},
+  {"role": "assistant", "tool_calls": [{"id": "c2", "function": {"name": "get_weather", "arguments": "{\"city\": \"Pune\"}"}}], "usage": {"prompt_tokens": 460, "completion_tokens": 30}},
+  {"role": "tool", "tool_call_id": "c2", "content": "Error: weather service unavailable"},
+  {"role": "assistant", "tool_calls": [{"id": "c3", "function": {"name": "get_weather", "arguments": "{ \"city\":\"Pune\" }"}}], "usage": {"prompt_tokens": 520, "completion_tokens": 30}},
+  {"role": "tool", "tool_call_id": "c3", "content": "Error: weather service unavailable"},
+  {"role": "assistant", "content": "Sorry, I can't reach the weather service right now.", "usage": {"prompt_tokens": 580, "completion_tokens": 20}}
+]}
